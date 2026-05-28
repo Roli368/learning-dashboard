@@ -32,7 +32,7 @@ export default function ActivityCard() {
               delay: index * 0.05,
               duration: 0.5,
             }}
-            className="w-full rounded-full bg-gradient-to-t from-blue-500 to-cyan-300"
+            className="flex-1 w-full rounded-full bg-gradient-to-t from-blue-500 to-cyan-300"
           />
         ))}
       </div>
